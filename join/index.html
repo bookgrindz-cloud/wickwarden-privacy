@@ -50,8 +50,9 @@
       <p>We're looking for early players on <strong>Android</strong>. It's free, there's nothing to buy, and you help the game launch on Google Play.</p>
       <ol>
         <li>Send us the Gmail address you use on your phone (the form below).</li>
-        <li>We'll email you a private install link as soon as it's ready, within a few days.</li>
-        <li>Install it and <strong>keep it on your phone for 14 days</strong>. Play whenever you like.</li>
+        <li>We add you to the tester list and email you, usually within a day.</li>
+        <li>Open the tester link on your phone, tap <strong>Become a tester</strong>, then install from Google Play.</li>
+        <li><strong>Keep it installed for 14 days.</strong> Play whenever you like.</li>
       </ol>
       <p class="note">For now it's Android only and United States only. iPhone isn't supported yet, sorry.</p>
     </div>
@@ -66,6 +67,13 @@
       <button class="btn" type="submit">Send my request</button>
       <p class="note">This opens your email app with the message ready. Just tap send. We only use your address to add you as a tester and send the install link.</p>
     </form>
+  </section>
+
+  <!-- Tester link (works only after we've added your Gmail) -->
+  <section id="already" class="card">
+    <h2>Already got our email?</h2>
+    <p class="dim small">This link works once we've added your Gmail. Open it on your Android phone while signed in with that Gmail.</p>
+    <a class="btn" href="https://play.google.com/apps/testing/com.wickwarden.game">Open the tester link</a>
   </section>
 
   <!-- Shown once the game is public -->
@@ -97,6 +105,7 @@
 
   if (MODE === "live" && PLAY_URL) {
     document.getElementById("testing").hidden = true;
+    document.getElementById("already").hidden = true;
     document.getElementById("live").hidden = false;
     document.getElementById("playLink").href = PLAY_URL;
   }
